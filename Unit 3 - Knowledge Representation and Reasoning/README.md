@@ -18,3 +18,12 @@
 | Tutorial 7 | 7 | Convert 5 English sentences to propositional and predicate logic | Practicing formalization of natural-language statements into logical form. | T1/R1 | RR2 | CO3 |
 | Tutorial 8 | 8 | Apply resolution refutation to prove a given theorem | Practicing theorem proving using the resolution refutation method. | R1 | RR2 | CO3 |
 | Tutorial 9 | 9 | Write 5 IF-THEN rules for car trouble diagnosis | Practicing production-rule formulation for a diagnostic scenario. | T1 | RR1 | CO3 |
+
+## Practical Solutions
+
+- [Practical 13](practical_13.py)
+- [Practical 14](practical_14.py)
+- [Practical 15](practical_15.py)
+- [Practical 16](practical_16.py)
+- [Practical 17](practical_17.py)
+- [Practical 18](practical_18.py)

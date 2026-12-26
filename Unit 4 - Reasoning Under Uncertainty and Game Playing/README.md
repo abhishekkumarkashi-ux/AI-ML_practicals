@@ -18,3 +18,12 @@
 | Tutorial 10 | 10 | Calculate prior, conditional, and posterior probabilities for a given diagnostic scenario | Practicing probability calculations used in diagnostic and predictive reasoning. | T1 | RR1 | CO4 |
 | Tutorial 11 | 11 | Construct a 2-level game tree for Tic-Tac-Toe and identify the optimal moves for each player | Practicing game-tree construction and identifying optimal play. | R1 | RR2 | CO4 |
 | Tutorial 12 | 12 | Trace Min-Max and Alpha-Beta Pruning on a 2-level Tic-Tac-Toe game tree | Practicing Min-Max evaluation and Alpha-Beta pruning by hand. | T1 | RR1 | CO4 |
+
+## Practical Solutions
+
+- [Practical 19](practical_19.py)
+- [Practical 20](practical_20.py)
+- [Practical 21](practical_21.py)
+- [Practical 22](practical_22.py)
+- [Practical 23](practical_23.py)
+- [Practical 24](practical_24.py)

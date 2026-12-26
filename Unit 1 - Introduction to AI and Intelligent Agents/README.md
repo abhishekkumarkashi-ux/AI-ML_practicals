@@ -18,3 +18,12 @@
 | Tutorial 1 | 1 | List 3 real-world AI applications and classify as Narrow/General/Super AI | Identifying and classifying real-world AI applications. | T1 | RR1 | CO1 |
 | Tutorial 2 | 2 | For a taxi driver and a medical diagnosis system, write the PEAS description and identify the agent type | Applying PEAS description and agent classification to real-world scenarios. | T1 | RR1 | CO1 |
 | Tutorial 3 | 3 | Classify 3 environments as fully/partially observable, deterministic/stochastic, static/dynamic; draw the state space for the 8-puzzle | Analyzing task-environment properties and representing a problem's state space for given scenarios. | T1 | RR1 | CO1 |
+
+## Practical Solutions
+
+- [Practical 1](practical_01.pl)
+- [Practical 2](practical_02.pl)
+- [Practical 3](practical_03.pl)
+- [Practical 4](practical_04.pl)
+- [Practical 5](practical_05.pl)
+- [Practical 6](practical_06.pl)

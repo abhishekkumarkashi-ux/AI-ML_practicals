@@ -18,3 +18,12 @@
 | Tutorial 13 | 13 | For 4 problems, identify whether supervised, unsupervised, or reinforcement learning applies; list preprocessing steps for a dirty dataset | Practicing classification of learning paradigms and identifying preprocessing needs. | T3 | RR1 | CO5 |
 | Tutorial 14 | 14 | Given a confusion matrix, calculate accuracy, precision, recall, and F1-score | Practicing computation of standard classification evaluation metrics. | R2 | RR2 | CO5 |
 | Tutorial 15 | 15 | Identify one ethical issue in facial recognition and suggest one mitigation strategy | Practicing identification and mitigation of AI ethics issues in a real-world application. | T3 | RR8 | CO5 |
+
+## Practical Solutions
+
+- [Practical 25](practical_25.py)
+- [Practical 26](practical_26.py)
+- [Practical 27](practical_27.py)
+- [Practical 28](practical_28.py)
+- [Practical 29](practical_29.py)
+- [Practical 30](practical_30.py)
